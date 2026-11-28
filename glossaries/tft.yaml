@@ -1,0 +1,169 @@
+# Glossary Trung -> Việt cho stream TFT (云顶之弈 / 金铲铲之战)
+# Bản khởi đầu: hãy sửa theo cách anh em VN thật sự nói. Agent đọc file này 1 lần mỗi video.
+# Format: "từ tiếng Trung": "cách dịch"   (có thể ghi chú sau dấu #)
+
+game:
+  云顶之弈: TFT
+  云顶: TFT
+  金铲铲之战: TFT Mobile
+  金铲铲: TFT Mobile          # chú ý: 金铲铲 cũng có thể là "Xẻng Vàng" (item), xem ngữ cảnh
+  赛季: mùa (set)
+  版本: phiên bản / patch
+  上分: leo rank
+  排位: rank
+  大师: Cao Thủ
+  宗师: Đại Cao Thủ
+  王者: Thách Đấu
+  国服: server Trung
+  韩服: server Hàn
+
+placement:
+  吃鸡: top 1
+  第一: top 1
+  前四: top 4
+  掉分: rớt điểm
+  第八: top 8
+
+economy:
+  经济: kinh tế
+  利息: lãi
+  连胜: chuỗi thắng
+  连败: chuỗi thua
+  血量: máu
+  掉血: mất máu
+  金币: vàng
+  存钱: giữ vàng
+  运营: vận hành kinh tế
+  升级: lên cấp
+  上人口: lên cấp
+  拉人口: lên cấp
+  D牌: roll
+  D: roll
+  搜牌: roll
+  刷新: roll
+  慢D: slow roll
+  梭哈: all-in
+  all in: all-in
+  卖: bán
+  卖血: bỏ máu (chấp nhận mất máu để giữ vàng)
+
+units:
+  卡: tướng                  # KHÔNG dịch là "thẻ"
+  棋子: tướng
+  一费: tướng 1 vàng
+  二费: tướng 2 vàng
+  三费: tướng 3 vàng
+  四费: tướng 4 vàng
+  五费: tướng 5 vàng
+  一星: 1 sao
+  两星: 2 sao
+  二星: 2 sao
+  三星: 3 sao
+  追三: lên 3 sao
+  赌狗: reroll
+  主C: carry chính
+  副C: carry phụ
+  C位: carry
+  前排: tuyến đầu / đỡ đòn
+  后排: tuyến sau
+  坦克: tank
+  站位: xếp vị trí
+  阵容: đội hình
+  羁绊: tộc hệ
+  转职: ấn               # emblem
+  成型: đội hình đã hoàn chỉnh
+
+items_and_augments:
+  装备: trang bị (item)
+  散件: đồ thành phần
+  成装: đồ hoàn chỉnh
+  神器: đồ Ornn / artifact
+  光明: đồ Ánh Sáng (radiant)
+  金铲子: Xẻng Vàng
+  金锅锅: Chảo Vàng
+  海克斯: lõi (augment)
+  海克斯强化: lõi (augment)
+  强化符文: lõi (augment)
+  选秀: vòng chọn đồ chung (carousel)
+  野怪: quái
+  野区: vòng quái
+
+stream:
+  兄弟们: anh em
+  家人们: anh em / mọi người
+  老铁: anh em
+  老铁们: anh em
+  宝宝们: mọi người
+  弹幕: chat
+  礼物: quà
+  刷礼物: tặng quà / donate
+  关注: follow
+  主播: streamer
+  下播: off stream
+  开播: lên sóng
+  666: đỉnh / quá ghê
+  绝了: đỉnh thật
+  离谱: vô lý thật / quá đáng
+  寄了: toang rồi
+  稳了: chắc rồi / ổn rồi
+  血亏: lỗ nặng
+  白给: cho không / phí
+
+# Tên tướng / tộc hệ theo set hiện tại: điền vào đây.
+# Server VN dùng tên tiếng Anh, nên map biệt danh tiếng Trung -> tên tiếng Anh.
+champions:
+  金克丝: Jinx
+  卡莎: Kai'Sa
+  亚索: Yasuo
+  永恩: Yone
+  阿狸: Ahri
+  劫: Zed
+  烬: Jhin
+  # 女枪: Miss Fortune
+  # 薇恩: Vayne
+  克格莫: Kog'Maw
+  大嘴: Kog'Maw
+  雷恩加尔: Rengar
+  狮子狗: Rengar
+  狮子: Rengar
+  瑟提: Sett
+  蔚: Vi
+  易: Master Yi
+  剑圣: Master Yi
+  约里克: Yorick
+  奈德丽: Nidalee
+  豹女: Nidalee
+  洛: Rakan
+  远古石甲虫: Ancient Krug
+  石甲虫: Krug
+
+# Tên đồ: tiếng Việt chưa đối chiếu với server VN, sửa lại nếu anh em gọi khác.
+items:
+  羊刀: Cuồng Đao
+  夜刃: Áo Choàng Bóng Tối
+  夜之锋刃: Áo Choàng Bóng Tối
+  水银: Khăn Giải Thuật
+  泰坦: Quyền năng
+  饮血: Huyết Kiếm
+  巨杀: Diệt Khổng Lồ
+  海妖: Móc diệt
+  板甲: Giáp Gai
+  智慧末刃: Đao tím
+  智慧魔刃: Đao tím
+  恶火小斧: Rìu hỏa ngục
+  鱼骨头: Pháo xương cá
+
+# Whisper hay nghe nhầm các từ này (bên phải là từ đúng).
+asr_errors:
+  色体: 瑟提
+  为: 蔚                    # chỉ khi ngữ cảnh đang nói về tướng
+  雷林加尔: 雷恩加尔
+  石头狗: 狮子狗
+  洋刀: 羊刀
+  烟刃: 夜刃
+  银血: 饮血
+  巨沙: 巨杀
+  神剑: 神器
+  绝材: 决赛圈
+
+traits: {}

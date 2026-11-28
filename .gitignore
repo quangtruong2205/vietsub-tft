@@ -1,0 +1,24 @@
+# Media and per-video working data
+input/
+projects/
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local settings
+.env
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

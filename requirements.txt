@@ -1,0 +1,13 @@
+# Vietsub: Python packages for ASR + vocal separation. ffmpeg/ffprobe must be on PATH.
+faster-whisper>=1.0
+
+# NVIDIA GPU (CUDA 12 runtime for CTranslate2). scripts/vietsub.py loads these DLLs itself on
+# Windows; without them it falls back to CPU int8.
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
+
+# Vocal separation (strip background music before ASR). Install the CUDA build of PyTorch FIRST,
+# otherwise pip pulls the CPU build (RTX 50xx needs cu128 or newer):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+demucs>=4.0
+soundfile>=0.12
