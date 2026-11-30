@@ -109,35 +109,8 @@ stream:
   血亏: lỗ nặng
   白给: cho không / phí
 
-# Tên tướng / tộc hệ theo set hiện tại: điền vào đây.
-# Server VN dùng tên tiếng Anh, nên map biệt danh tiếng Trung -> tên tiếng Anh.
-champions:
-  金克丝: Jinx
-  卡莎: Kai'Sa
-  亚索: Yasuo
-  永恩: Yone
-  阿狸: Ahri
-  劫: Zed
-  烬: Jhin
-  # 女枪: Miss Fortune
-  # 薇恩: Vayne
-  克格莫: Kog'Maw
-  大嘴: Kog'Maw
-  雷恩加尔: Rengar
-  狮子狗: Rengar
-  狮子: Rengar
-  瑟提: Sett
-  蔚: Vi
-  易: Master Yi
-  剑圣: Master Yi
-  约里克: Yorick
-  奈德丽: Nidalee
-  豹女: Nidalee
-  洛: Rakan
-  远古石甲虫: Ancient Krug
-  石甲虫: Krug
-
-# Tên đồ: tiếng Việt chưa đối chiếu với server VN, sửa lại nếu anh em gọi khác.
+# Tên đồ. Phần đầu: người dùng đã duyệt. Phần sau: lấy từ datatft.com set 19 (tên Trung + biệt danh),
+# tên Việt điền theo client VN, CHƯA đối chiếu; mục chỉ có tên tiếng Anh = chưa rõ tên Việt, giữ tiếng Anh.
 items:
   羊刀: Cuồng Đao
   夜刃: Áo Choàng Bóng Tối
@@ -147,11 +120,247 @@ items:
   饮血: Huyết Kiếm
   巨杀: Diệt Khổng Lồ
   海妖: Móc diệt
-  板甲: Giáp Gai
+  板甲: Thú Tượng           # Gargoyle Stoneplate (người dùng sửa 11/2026)
   智慧末刃: Đao tím
   智慧魔刃: Đao tím
   恶火小斧: Rìu hỏa ngục
   鱼骨头: Pháo xương cá
+  # đã duyệt qua video (11/2026)
+  正义: Bàn tay công lí      # Hand of Justice
+  破防: Chùy Đoản Côn        # Striker's Flail
+  破甲弓: Cung Xanh          # Last Whisper
+  杀人剑: Kiếm Tử Thần       # Deathblade
+  无尽: Vô Cực Kiếm
+  偷偷: Găng Đạo Tặc
+  狂徒: Giáp Máu Warmog
+  绿甲: Giáp Tâm Linh
+  血手: Móng Vuốt Sterak
+  投机者: Kiếm Của Tay Bạc
+
+  # --- thành phần ---
+  暴风大剑: Kiếm B.F.  # B.F. Sword
+  大剑: Kiếm B.F.
+  暴风之剑: Kiếm B.F.
+  反曲之弓: Cung Gỗ  # Recurve Bow
+  弓: Cung Gỗ
+  反曲弓: Cung Gỗ
+  无用大棒: Gậy Quá Khổ  # Needlessly Large Rod
+  大棒: Gậy Quá Khổ
+  女神之泪: Nước Mắt Nữ Thần  # Tear Of The Goddess
+  眼泪: Nước Mắt Nữ Thần
+  水滴: Nước Mắt Nữ Thần
+  锁子甲: Giáp Lưới  # Chain Vest
+  负极斗篷: Áo Choàng Bạc  # Negatron Cloak
+  斗篷: Áo Choàng Bạc
+  巨人腰带: Đai Khổng Lồ  # Giant's Belt
+  腰带: Đai Khổng Lồ
+  拳套: Găng Đấu Tập  # Sparring Gloves
+  金铲铲: Xẻng Vàng  # Spatula
+  金锅锅: Chảo Vàng  # Frying Pan
+
+  # --- đồ ghép ---
+  死亡之刃: Kiếm Tử Thần  # Deathblade
+  锐利之刃: Kiếm Tử Thần
+  巨人杀手: Diệt Khổng Lồ  # Giant Slayer
+  巨人捕手: Diệt Khổng Lồ
+  海克斯科技枪刃: Kiếm Súng Hextech  # Hextech Gunblade
+  科技枪: Kiếm Súng Hextech
+  朔极之矛: Giáo Shojin  # Spear of Shojin
+  青龙刀: Giáo Shojin
+  青龙: Giáo Shojin
+  复活甲: Áo Choàng Bóng Tối
+  饮血剑: Huyết Kiếm  # Bloodthirster
+  汲取剑: Huyết Kiếm
+  斯特拉克的挑战护手: Móng Vuốt Sterak  # Sterak's Gage
+  挑战护手: Móng Vuốt Sterak
+  无尽之刃: Vô Cực Kiếm  # Infinity Edge
+  红霸符: Bùa Đỏ  # Red Buff
+  红BUFF: Bùa Đỏ
+  红buff: Bùa Đỏ
+  鬼索的狂暴之刃: Cuồng Đao  # Guinsoo's Rageblade
+  虚空之杖: Trượng Hư Vô  # Void Staff
+  法穿棒: Trượng Hư Vô
+  虚空杖: Trượng Hư Vô
+  法穿: Trượng Hư Vô
+  泰坦的坚决: Quyền năng  # Titan's Resolve
+  海妖之怒: Móc diệt  # Kraken's Fury
+  纳什之牙: Nanh Nashor  # Nashor's Tooth
+  纳什: Nanh Nashor
+  最后的轻语: Cung Xanh  # Last Whisper
+  轻语: Cung Xanh
+  穿甲弓: Cung Xanh
+  灭世者的死亡之帽: Mũ Phù Thủy  # Rabadon's Deathcap
+  帽子: Mũ Phù Thủy
+  班克斯的魔法帽: Mũ Phù Thủy
+  大天使之杖: Quyền Trượng Thiên Thần  # Archangel's Staff
+  大天使: Quyền Trượng Thiên Thần
+  冕卫: Crownguard
+  离子火花: Ionic Spark
+  离子: Ionic Spark
+  莫雷洛秘典: Quỷ Thư Morello  # Morellonomicon
+  鬼书: Quỷ Thư Morello
+  珠光护手: Găng Bảo Thạch  # Jeweled Gauntlet
+  法爆: Găng Bảo Thạch
+  蓝霸符: Bùa Xanh  # Blue Buff
+  蓝BUFF: Bùa Xanh
+  蓝buff: Bùa Xanh
+  圣盾使的誓约: Lời Thề Hộ Vệ  # Protector's Vow
+  冰甲: Lời Thề Hộ Vệ
+  适应性头盔: Mũ Thích Nghi  # Adaptive Helm
+  头盔: Mũ Thích Nghi
+  振奋盔甲: Giáp Tâm Linh  # Spirit Visage
+  振奋: Giáp Tâm Linh
+  正义之手: Bàn tay công lí  # Hand Of Justice
+  棘刺背心: Giáp Gai  # Bramble Vest
+  反甲: Giáp Gai
+  石像鬼石板甲: Thú Tượng  # Gargoyle Stoneplate
+  石像鬼: Thú Tượng
+  日炎斗篷: Áo Choàng Lửa  # Sunfire Cape
+  日炎: Áo Choàng Lửa
+  坚定之心: Trái Tim Kiên Định  # Steadfast Heart
+  心之刚: Trái Tim Kiên Định
+  巨龙之爪: Vuốt Rồng  # Dragon's Claw
+  龙牙: Vuốt Rồng
+  薄暮法袍: Evenshroud
+  法袍: Evenshroud
+  薄暮: Evenshroud
+  狂徒铠甲: Giáp Máu Warmog  # Warmog's Armor
+  强袭者的链枷: Chùy Đoản Côn  # Striker's Flail
+  破防者: Chùy Đoản Côn
+  窃贼手套: Găng Đạo Tặc  # Thief's Gloves
+  秘法手套: Găng Đạo Tặc
+  金铲铲冠冕: Vương Miện Chiến Thuật Gia  # Tacticians Crown
+  自然之力: Vương Miện Chiến Thuật Gia
+  冠冕: Vương Miện Chiến Thuật Gia
+  金锅锅冠冕: Khiên Chiến Thuật Gia  # Tacticians Shield
+  金锅铲冠冕: Áo Choàng Chiến Thuật Gia  # Tactician's Cape
+
+  # --- đồ Ornn / tạo tác ---
+  虚空护手: Găng Hư Không
+  黎明圣盾: Aegis of Dawn
+  黄昏圣盾: Aegis of Dusk
+  永恒契约: Eternal Pact
+  黎明核心: Dawncore
+  纳沃利烁刃: Đao chớp
+  迅刃: Đao chớp
+  烁刃: Đao chớp
+  斯塔缇克电刃: Dao Điện Statikk  # Statikk Shiv
+  电刀: Dao Điện Statikk
+  巨型九头蛇: Rìu Mãng Xà   # Titanic Hydra
+  巨九: Rìu Mãng Xà 
+  顽强不屈: Bất Khuất
+  死亡蔑视: Vũ Khúc Tử Thần
+  死舞: Vũ Khúc Tử Thần
+  死亡之蔑: Vũ Khúc Tử Thần
+  三相之力: Tam Hợp Kiếm  # Infinity Force
+  三相: Tam Hợp Kiếm
+  金币收集者: Đại Bác Hải Tặc
+  收集者: Đại Bác Hải Tặc
+  中娅悖论: Lưỡng cực Zhonya  # Zhonya's Paradox
+  金身: Lưỡng cực Zhonya
+  中娅: Lưỡng cực Zhonya
+  碎舰者: Búa Tiến Công
+  破舰者: Búa Tiến Công
+  大亨之铠: Giáp Đại Hãn
+  大亨: Giáp Đại Hãn
+  投机者之刃: Kiếm Của Tay Bạc  # Gambler's Blade
+  飞升护符: Bùa Thăng Hoa
+  金丹: Bùa Thăng Hoa
+  连指手套: Găng Đấu Sĩ
+  连指: Găng Đấu Sĩ
+  疾射火炮: Đại Bác Liên Thanh  # Rapid Firecannon
+  火炮: Đại Bác Liên Thanh
+  密银黎明: Chùy Bạch Ngân
+  密银: Chùy Bạch Ngân
+  枯萎珠宝: Đá Hắc Hóa
+  枯萎: Đá Hắc Hóa
+  巫妖之祸: Kiếm Tai Ương  # Lich Bane
+  巫妖: Kiếm Tai Ương
+  光盾徽章: Huy Hiệu Thánh Khiên
+  光盾: Huy Hiệu Thánh Khiên
+  探索者的护臂: Giáp Tay Seeker
+  护臂: Giáp Tay Seeker
+  卢登的激荡: Bão Tố Luden  # Luden's Tempest
+  卢登: Bão Tố Luden
+  魔蕴: Thánh Kiếm Manazane
+  禁忌雕像: Dị Vật Tai Ương
+  视界专注: Kính Nhắm Ma Pháp
+  帽子饮品: Nước Cappa
+  巴德的旅者号角: Tù Và Lữ Khách của Bard
+  兰顿之兆: Khiên Băng Randuin
+  兹若特传送门: Cổng Dịch Chuyển Zz'Rot
+  基克的先驱: Cờ Hiệu Zeke
+  能量圣杯: Chén Thánh Sức Mạnh
+  天祈绘卷: Cuộn Tranh Thiên Cầu
+  异兽绘卷: Cuộn Tranh Dị Thú
+
+  # --- ánh sáng (光明版X / 光明X -> X Ánh Sáng; biệt danh như bản thường) ---
+  光明版死亡之刃: Kiếm Tử Thần Ánh Sáng  # Radiant Deathblade
+  光明版巨人杀手: Diệt Khổng Lồ Ánh Sáng  # Radiant Giant Slayer
+  光明版海克斯科技枪刃: Kiếm Súng Hextech Ánh Sáng  # Radiant Hextech Gunblade
+  光明版朔极之矛: Giáo Shojin Ánh Sáng  # Radiant Spear of Shojin
+  光明版夜之锋刃: Áo Choàng Bóng Tối Ánh Sáng  # Radiant Edge of Night
+  光明版饮血剑: Huyết Kiếm Ánh Sáng  # Radiant Bloodthirster
+  光明版斯特拉克的挑战护手: Móng Vuốt Sterak Ánh Sáng  # Radiant Sterak's Gage
+  光明版无尽之刃: Vô Cực Kiếm Ánh Sáng  # Radiant Infinity Edge
+  光明版红霸符: Bùa Đỏ Ánh Sáng  # Radiant Red Buff
+  光明版鬼索的狂暴之刃: Cuồng Đao Ánh Sáng  # Radiant Guinsoo's Rageblade
+  光明版虚空之杖: Trượng Hư Vô Ánh Sáng  # Radiant Void Staff
+  光明版泰坦的坚决: Quyền năng Ánh Sáng  # Radiant Titan's Resolve
+  光明版海妖之怒: Móc diệt Ánh Sáng  # Radiant Kraken's Fury
+  光明版纳什之牙: Nanh Nashor Ánh Sáng  # Radiant Nashor's Tooth
+  光明版最后的轻语: Cung Xanh Ánh Sáng  # Radiant Last Whisper
+  光明版灭世者的死亡之帽: Mũ Phù Thủy Ánh Sáng  # Radiant Rabadon's Deathcap
+  光明版大天使之杖: Quyền Trượng Thiên Thần Ánh Sáng  # Radiant Archangel's Staff
+  棱彩版冕卫: Crownguard Ánh Sáng  # Prismatic Crownguard
+  光明版离子火花: Ionic Spark Ánh Sáng  # Radiant Ionic Spark
+  光明版莫雷洛秘典: Quỷ Thư Morello Ánh Sáng  # Radiant Morellonomicon
+  光明版珠光护手: Găng Bảo Thạch Ánh Sáng  # Radiant Jeweled Gauntlet
+  光明版蓝霸符: Bùa Xanh Ánh Sáng  # Radiant Blue Buff
+  光明版圣盾使的誓约: Lời Thề Hộ Vệ Ánh Sáng  # Radiant Protector's Vow
+  光明版适应性头盔: Mũ Thích Nghi Ánh Sáng  # Radiant Adaptive Helm
+  光明版振奋盔甲: Giáp Tâm Linh Ánh Sáng  # Radiant Spirit Visage
+  光明版正义之手: Bàn tay công lí Ánh Sáng  # Radiant Hand of Justice
+  光明版棘刺背心: Giáp Gai Ánh Sáng  # Radiant Bramble Vest
+  光明版石像鬼石板甲: Thú Tượng Ánh Sáng  # Radiant Gargoyle Stoneplate
+  光明版日炎斗篷: Áo Choàng Lửa Ánh Sáng  # Radiant Sunfire Cape
+  光明版坚定之心: Trái Tim Kiên Định Ánh Sáng  # Radiant Steadfast Heart
+  光明版巨龙之爪: Vuốt Rồng Ánh Sáng  # Radiant Dragon's Claw
+  光明版薄暮法袍: Evenshroud Ánh Sáng  # Radiant Evenshroud
+  光明版水银: Khăn Giải Thuật Ánh Sáng  # Radiant Quicksilver
+  光明版狂徒铠甲: Giáp Máu Warmog Ánh Sáng  # Radiant Warmog's Armor
+  光明版强袭者的链枷: Chùy Đoản Côn Ánh Sáng  # Radiant Striker's Flail
+  光明版窃贼手套: Găng Đạo Tặc Ánh Sáng  # Radiant Thief's Gloves
+
+  # --- ấn (X纹章 / X转 -> Ấn X) ---
+  K/DA纹章: Ấn K/DA  # K/DA Emblem
+  心之钢纹章: Ấn Heartsteel  # Heartsteel Emblem
+  法师纹章: Ấn Pháp Sư  # Pháp Sư Emblem
+  护卫纹章: Ấn Vệ Sĩ  # Vệ Sĩ Emblem
+  大触打击乐纹章: Ấn IllBeats  # IllBeats Emblem
+  离子火花纹章: Ấn Ionic Spark  # Ionic Spark Emblem
+  摇滚恶魔纹章: Ấn Rock  # Rock Emblem
+  海之歌纹章: Ấn Beach Pop  # Beach Pop Emblem
+  五杀乐队纹章: Ấn Pentakill  # Pentakill Emblem
+  爵士乐纹章: Ấn Jazz  # Jazz Emblem
+  爵士转: Ấn Jazz
+  真实伤害纹章: Ấn True Damage  # True Damage Emblem
+  迅击鼓手纹章: Ấn Tốc Kích  # Tốc Kích Emblem
+  非主流纹章: Ấn Ngoại Đạo  # Ngoại Đạo Emblem
+  古典乐纹章: Ấn Cổ Điển  # Classical Emblem
+  古典转: Ấn Cổ Điển
+  编舞师纹章: Ấn Biên Đạo  # Biên Đạo Emblem
+  主宰纹章: Ấn Dũng Sĩ  # Dũng Sĩ Emblem
+  经纪人纹章: Ấn Quản Lý  # Quản Lí Emblem
+  舞者纹章: Ấn Đồ Tể  # Slayer Emblem
+  音乐制作人纹章: Ấn Hitmaker  # Hitmaker Emblem
+  主唱纹章: Ấn Đấu Sĩ  # Frontman Emblem
+  高能流行纹章: Ấn Hyperpop  # Hyperpop Emblem
+  天才纹章: Ấn Phi Thường  # Phi Thường Emblem
+
+  # --- khác ---
+  幸运装备宝箱: Rương Đồ May Mắn  # Lucky Item Chest
+  光明版幸运装备宝箱: Rương Đồ May Mắn Ánh Sáng  # Radiant Lucky Item Chest
 
 # Whisper hay nghe nhầm các từ này (bên phải là từ đúng).
 asr_errors:
@@ -166,4 +375,123 @@ asr_errors:
   神剑: 神器
   绝材: 决赛圈
 
-traits: {}
+# Tộc hệ: VN dùng tên tiếng Anh, trừ các tên người dùng đã sửa ở đầu mục.
+traits:
+  舞者: Đồ tể               # Slayer (người dùng sửa)
+  斗士: đấu sĩ              # Frontman; cả 战士 trong ngữ cảnh đồ/tướng
+  射手: Xạ Thuật Sư         # Trickshot
+  花式射手: Xạ Thuật Sư
+
+  # --- tộc (origin) set 19, từ datatft.com ---
+  国风: Gu Feng  # 4 tướng
+  古風: Gu Feng
+  爵士乐: Jazz  # 4 tướng
+  爵士: Jazz
+  爵士樂: Jazz
+  高能流行: Hyperpop  # 5 tướng
+  流行乐: Hyperpop
+  超流行: Hyperpop
+  酷炫节拍: Illbeats  # 4 tướng
+  节拍: Illbeats
+  古典乐: Classical  # 7 tướng
+  古典: Classical
+  古典樂: Classical
+  离子火花: Ionic Spark  # 11 tướng
+  火花: Ionic Spark
+  海之歌: Beach Pop  # 8 tướng
+  海灘流行樂: Beach Pop
+  真实伤害: True Damage  # 7 tướng
+  真伤: True Damage
+  心之钢: Heartsteel  # 8 tướng
+  心鋼之聲: Heartsteel
+  五杀乐队: Pentakill  # 8 tướng
+  五杀: Pentakill
+  殺五社: Pentakill
+  摇滚恶魔: Rock  # 7 tướng
+  摇滚: Rock
+  搖滾樂: Rock
+  "K/DA": K/DA  # 9 tướng
+  电子舞曲: EDM  # 2 tướng
+  电子: EDM
+  電子舞曲: EDM
+  "R&B": R&B  # 2 tướng
+  独立音乐人: Indie  # 1 tướng
+  硬地音樂: Indie
+  超级巨星: Superstar  # 1 tướng
+  超級巨星: Superstar
+  明日新星: Rising Star  # 1 tướng
+  閃耀新星: Rising Star
+  情緒搖滾: Emo  # 1 tướng
+  作曲家: Composer  # 1 tướng
+  作曲: Composer
+  乡村音乐: Country  # 1 tướng
+  鄉村音樂: Country
+  合成器浪潮: Synthwave  # 1 tướng
+  合成波: Synthwave
+  迪斯科: Disco  # 1 tướng
+  迪斯可: Disco
+  哥特: Goth  # 1 tướng
+  乐风仙子: Windblessed  # 1 tướng
+  風之女神: Windblessed
+  说唱女王: Freestyle  # 1 tướng
+  自由發揮: Freestyle
+  节奏大师: Beat Master  # 1 tướng
+  節奏大師: Beat Master
+  马里亚奇: Mariachi  # 1 tướng
+  流浪樂手: Mariachi
+  气氛大王: Hype Man  # 1 tướng
+  熱潮製造者: Hype Man
+  探戈: Tango  # 1 tướng
+  灵罗吉他: Melodic Heart  # 1 tướng
+  旋律之心: Melodic Heart
+  8比特音乐: 8-Bit  # 1 tướng
+  唱片大亨: Record Mogul  # 1 tướng
+  音樂界巨頭: Record Mogul
+  音乐总监: Producer  # 1 tướng
+  製作人: Producer
+  幻翎BOYS: Boy Band  # 1 tướng
+  男子乐队: Boy Band
+  男團: Boy Band
+  一只怪乐团: One Monster Band  # 1 tướng
+  一怪樂團: One Monster Band
+
+  # --- hệ (class) set 19, từ datatft.com ---
+  经纪人: Quản Lí  # 3 tướng
+  经纪: Quản Lí
+  經紀人: Quản Lí
+  炫技射手: Xạ Thuật Sư  # Trickshot, 6 tướng
+  编舞师: Biên Đạo  # 8 tướng
+  编舞: Biên Đạo
+  編舞者: Biên Đạo
+  非主流: Ngoại Đạo  # 6 tướng
+  混沌: Ngoại Đạo
+  叛徒: Ngoại Đạo
+  音乐制作人: Hitmaker  # 6 tướng
+  制作人: Hitmaker
+  金曲製造機: Hitmaker
+  安可: Encore  # 7 tướng
+  炫音: Encore
+  要不要來首安可曲: Encore
+  护卫: Vệ Sĩ  # 7 tướng
+  保鑣: Vệ Sĩ
+  裁决: Đồ tể  # Slayer, 8 tướng
+  殺戮者: Đồ tể
+  法师: Pháp Sư  # 7 tướng
+  奧術大師: Pháp Sư
+  主唱: Đấu sĩ  # Frontman, 10 tướng
+  合奏: Collab  # 1 tướng
+  合作: Collab
+  迅击鼓手: Tốc Kích  # 8 tướng
+  攻手: Tốc Kích
+  迅捷先鋒: Tốc Kích
+  主宰: Dũng Sĩ  # 9 tướng
+  重裝戰士: Dũng Sĩ
+  天才: Phi Thường  # 6 tướng
+  不世之才: Phi Thường
+
+phrases:
+  九五: 9-5 (exodia)
+  翻车: ngã ngựa
+  闭环: khép kín
+  开门站位: xếp dàn ra hai bên
+  战力海克斯: lõi đánh nhau
