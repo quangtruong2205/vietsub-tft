@@ -22,3 +22,6 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Bilibili login cookie (vietsub.py fetch)
+.bilibili_cookie

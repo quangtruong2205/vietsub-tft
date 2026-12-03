@@ -11,3 +11,12 @@ nvidia-cudnn-cu12==9.*
 #   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
 demucs>=4.0
 soundfile>=0.12
+
+# OCR of burned-in subtitles / on-screen text (`ocr`, `screen`, `overlay`). Runs on the CUDA
+# PyTorch above (~30 ms/frame); without CUDA it falls back to ONNX Runtime on CPU (much slower).
+rapidocr>=3.4
+
+# Vietnamese AI dubbing (`dub`): VieNeu-TTS v3 Turbo, voice cloning, runs on the CUDA PyTorch above.
+# First run downloads the model from Hugging Face (pnnbao-ump/VieNeu-TTS-v3-Turbo + MOSS audio codec).
+vieneu>=3.7
+transformers==4.57.6
